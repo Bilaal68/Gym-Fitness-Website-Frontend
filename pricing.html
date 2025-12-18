@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="POWERHOUSE GYM membership pricing. Flexible plans for every budget. No hidden fees, cancel anytime.">
+    <title>Membership & Pricing | POWERHOUSE GYM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                <span class="logo-text">POWER<span class="accent">HOUSE</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="classes.html" class="nav-link">Classes</a></li>
+                    <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+                    <li><a href="schedule.html" class="nav-link">Schedule</a></li>
+                    <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="contact.html#trial" class="btn btn-primary btn-sm">Start Free Trial</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="classes.html" class="mobile-nav-link">Classes</a></li>
+            <li><a href="trainers.html" class="mobile-nav-link">Trainers</a></li>
+            <li><a href="schedule.html" class="mobile-nav-link">Schedule</a></li>
+            <li><a href="pricing.html" class="mobile-nav-link active">Pricing</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html#trial" class="btn btn-primary btn-block">Start Free Trial</a>
+    </div>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero page-hero-sm">
+            <div class="page-hero-bg">
+                <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=1920&q=80" alt="Gym equipment">
+            </div>
+            <div class="page-hero-overlay"></div>
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Membership & <span class="accent">Pricing</span></h1>
+                    <p>Transparent pricing. No hidden fees. Cancel anytime.</p>
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span>/</span>
+                        <span>Pricing</span>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Toggle -->
+        <section class="section pricing-section">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Choose Your Plan</span>
+                    <h2 class="section-title">Simple, Transparent <span class="accent">Pricing</span></h2>
+                    <p class="section-subtitle">All plans include a 7-day free trial. No credit card required to start.</p>
+                </div>
+
+                <!-- Billing Toggle -->
+                <div class="billing-toggle animate-on-scroll">
+                    <span class="toggle-label" data-billing="monthly">Monthly</span>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="billingToggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <span class="toggle-label" data-billing="annual">Annual <span class="save-badge">Save 20%</span></span>
+                </div>
+
+                <!-- Pricing Cards -->
+                <div class="pricing-full-grid">
+                    <!-- Basic Plan -->
+                    <div class="pricing-full-card animate-on-scroll">
+                        <div class="pricing-header">
+                            <h3>Basic</h3>
+                            <p class="pricing-desc">Perfect for getting started</p>
+                            <div class="price">
+                                <span class="currency">ETB</span>
+                                <span class="amount monthly-price">29</span>
+                                <span class="amount annual-price" style="display:none;">23</span>
+                                <span class="period">/month</span>
+                            </div>
+                            <p class="annual-note" style="display:none;">Billed annually (ETB2276/year)</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li class="included"><i class="fas fa-check"></i> Full gym access (5AM-11PM)</li>
+                            <li class="included"><i class="fas fa-check"></i> Locker room & showers</li>
+                            <li class="included"><i class="fas fa-check"></i> Free WiFi</li>
+                            <li class="included"><i class="fas fa-check"></i> Fitness assessment</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Group fitness classes</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Personal training</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Sauna & spa access</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Guest passes</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block membership-btn" data-plan="Basic">Choose Basic</button>
+                    </div>
+
+                    <!-- Premium Plan -->
+                    <div class="pricing-full-card featured animate-on-scroll">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Premium</h3>
+                            <p class="pricing-desc">Best value for fitness enthusiasts</p>
+                            <div class="price">
+                                <span class="currency">ETB</span>
+                                <span class="amount monthly-price">59</span>
+                                <span class="amount annual-price" style="display:none;">47</span>
+                                <span class="period">/month</span>
+                            </div>
+                            <p class="annual-note" style="display:none;">Billed annually (1000ETB/year)</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li class="included"><i class="fas fa-check"></i> Everything in Basic</li>
+                            <li class="included"><i class="fas fa-check"></i> Unlimited group classes</li>
+                            <li class="included"><i class="fas fa-check"></i> Sauna & steam room</li>
+                            <li class="included"><i class="fas fa-check"></i> 2 PT sessions/month</li>
+                            <li class="included"><i class="fas fa-check"></i> Nutrition consultation</li>
+                            <li class="included"><i class="fas fa-check"></i> Towel service</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Unlimited PT sessions</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Guest passes</li>
+                        </ul>
+                        <button class="btn btn-primary btn-block membership-btn" data-plan="Premium">Choose Premium</button>
+                    </div>
+
+                    <!-- VIP Plan -->
+                    <div class="pricing-full-card animate-on-scroll">
+                        <div class="pricing-header">
+                            <h3>VIP</h3>
+                            <p class="pricing-desc">The ultimate fitness experience</p>
+                            <div class="price">
+                                <span class="currency">ETB</span>
+                                <span class="amount monthly-price">99</span>
+                                <span class="amount annual-price" style="display:none;">79</span>
+                                <span class="period">/month</span>
+                            </div>
+                            <p class="annual-note" style="display:none;">Billed annually (ETB8948/year)</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li class="included"><i class="fas fa-check"></i> Everything in Premium</li>
+                            <li class="included"><i class="fas fa-check"></i> Unlimited PT sessions</li>
+                            <li class="included"><i class="fas fa-check"></i> Priority class booking</li>
+                            <li class="included"><i class="fas fa-check"></i> 4 guest passes/month</li>
+                            <li class="included"><i class="fas fa-check"></i> Exclusive VIP events</li>
+                            <li class="included"><i class="fas fa-check"></i> Massage (1/month)</li>
+                            <li class="included"><i class="fas fa-check"></i> Premium locker</li>
+                            <li class="included"><i class="fas fa-check"></i> 24/7 access</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block membership-btn" data-plan="VIP">Choose VIP</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="section offers-section">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Special Offers</span>
+                    <h2 class="section-title">Exclusive <span class="accent">Discounts</span></h2>
+                </div>
+                <div class="offers-grid">
+                    <div class="offer-card animate-on-scroll">
+                        <div class="offer-icon"><i class="fas fa-user-graduate"></i></div>
+                        <h3>Student Discount</h3>
+                        <p class="offer-discount">20% OFF</p>
+                        <p>Valid student ID required. Available on all plans.</p>
+                    </div>
+                    <div class="offer-card animate-on-scroll">
+                        <div class="offer-icon"><i class="fas fa-users"></i></div>
+                        <h3>Family Plan</h3>
+                        <p class="offer-discount">ETB149/month</p>
+                        <p>Up to 4 family members. Premium access for all.</p>
+                    </div>
+                    <div class="offer-card animate-on-scroll">
+                        <div class="offer-icon"><i class="fas fa-building"></i></div>
+                        <h3>Corporate Rates</h3>
+                        <p class="offer-discount">25% OFF</p>
+                        <p>For companies with 10+ employees. Contact us for details.</p>
+                    </div>
+                    <div class="offer-card animate-on-scroll">
+                        <div class="offer-icon"><i class="fas fa-medal"></i></div>
+                        <h3>Senior Discount</h3>
+                        <p class="offer-discount">15% OFF</p>
+                        <p>For members 65+. Available on all plans.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="section comparison-section">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Compare Plans</span>
+                    <h2 class="section-title">Feature <span class="accent">Comparison</span></h2>
+                </div>
+                <div class="comparison-table-wrapper animate-on-scroll">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Basic</th>
+                                <th class="featured">Premium</th>
+                                <th>VIP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Gym Access Hours</td>
+                                <td>5AM - 11PM</td>
+                                <td class="featured">5AM - 11PM</td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td>Group Classes</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured"><i class="fas fa-check text-success"></i> Unlimited</td>
+                                <td><i class="fas fa-check text-success"></i> Unlimited + Priority</td>
+                            </tr>
+                            <tr>
+                                <td>Personal Training</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured">2 sessions/month</td>
+                                <td>Unlimited</td>
+                            </tr>
+                            <tr>
+                                <td>Sauna & Steam</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured"><i class="fas fa-check text-success"></i></td>
+                                <td><i class="fas fa-check text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Guest Passes</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured"><i class="fas fa-times text-muted"></i></td>
+                                <td>4/month</td>
+                            </tr>
+                            <tr>
+                                <td>Towel Service</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured"><i class="fas fa-check text-success"></i></td>
+                                <td><i class="fas fa-check text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Nutrition Consult</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured"><i class="fas fa-check text-success"></i></td>
+                                <td><i class="fas fa-check text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Monthly Massage</td>
+                                <td><i class="fas fa-times text-muted"></i></td>
+                                <td class="featured"><i class="fas fa-times text-muted"></i></td>
+                                <td><i class="fas fa-check text-success"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section faq-section">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Questions?</span>
+                    <h2 class="section-title">Frequently Asked <span class="accent">Questions</span></h2>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item animate-on-scroll">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is there a contract or commitment?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>No! All our memberships are month-to-month with no long-term contracts. You can cancel anytime with 30 days notice. We believe in earning your membership every month.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What's included in the free trial?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Your 7-day free trial includes full gym access, one group class, and a complimentary fitness assessment with one of our trainers. No credit card required to start.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I freeze my membership?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! You can freeze your membership for up to 3 months per year for a small fee of $10/month. This is great for vacations, injuries, or busy periods.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I upgrade or downgrade my plan?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely! You can change your plan at any time. Upgrades take effect immediately, and downgrades take effect at the start of your next billing cycle.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Do you offer refunds?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! We offer a 30-day money-back guarantee on all new memberships. If you're not completely satisfied, we'll refund your first month's payment, no questions asked.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Modal -->
+        <div class="modal" id="membershipModal">
+            <div class="modal-overlay"></div>
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close modal">&times;</button>
+                <h2>Join <span class="accent" id="selectedPlan">Plan</span></h2>
+                <p class="modal-subtitle">Start your fitness journey today</p>
+                <form class="membership-form" id="membershipForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="memberEmail">Email *</label>
+                        <input type="email" id="memberEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="memberPhone">Phone *</label>
+                        <input type="tel" id="memberPhone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="startDate">Preferred Start Date</label>
+                        <input type="date" id="startDate" name="startDate">
+                    </div>
+                    <div class="form-note">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Demo Mode: Form submissions are simulated</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Start Membership</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="section cta-section">
+            <div class="cta-bg">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1920&q=80" alt="Fitness motivation">
+            </div>
+            <div class="cta-overlay"></div>
+            <div class="container">
+                <div class="cta-content animate-on-scroll">
+                    <h2>Still Have <span class="accent">Questions</span>?</h2>
+                    <p>Our team is here to help you find the perfect plan for your goals.</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+                        <a href="tel:+15551234567" class="btn btn-outline btn-lg"><i class="fas fa-phone"></i> (555) 123-4567</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                        <span class="logo-text">POWER<span class="accent">HOUSE</span></span>
+                    </a>
+                    <p>Transform your body and mind with the best fitness community in the city.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="classes.html#strength">Strength Training</a></li>
+                        <li><a href="classes.html#cardio">Cardio</a></li>
+                        <li><a href="classes.html#yoga">Yoga</a></li>
+                        <li><a href="classes.html#hiit">HIIT</a></li>
+                        <li><a href="classes.html#boxing">Boxing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, Gym City, GC 12345</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+15551234567">(555) 123-4567</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@powerhousegym.com">info@powerhousegym.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 POWERHOUSE GYM. All rights reserved | By Bilal.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>

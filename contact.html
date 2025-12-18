@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact POWERHOUSE GYM. Visit us, call, or send a message. Book your free trial today!">
+    <title>Contact Us | POWERHOUSE GYM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                <span class="logo-text">POWER<span class="accent">HOUSE</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="classes.html" class="nav-link">Classes</a></li>
+                    <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+                    <li><a href="schedule.html" class="nav-link">Schedule</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#trial" class="btn btn-primary btn-sm">Start Free Trial</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="classes.html" class="mobile-nav-link">Classes</a></li>
+            <li><a href="trainers.html" class="mobile-nav-link">Trainers</a></li>
+            <li><a href="schedule.html" class="mobile-nav-link">Schedule</a></li>
+            <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+            <li><a href="contact.html" class="mobile-nav-link active">Contact</a></li>
+        </ul>
+        <a href="#trial" class="btn btn-primary btn-block">Start Free Trial</a>
+    </div>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero page-hero-sm">
+            <div class="page-hero-bg">
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1920&q=80" alt="Gym reception">
+            </div>
+            <div class="page-hero-overlay"></div>
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Contact <span class="accent">Us</span></h1>
+                    <p>We'd love to hear from you. Get in touch today!</p>
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span>/</span>
+                        <span>Contact</span>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info Cards -->
+        <section class="section contact-info-section">
+            <div class="container">
+                <div class="contact-cards">
+                    <div class="contact-card animate-on-scroll">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Visit Us</h3>
+                        <p>123 Fitness Street<br>Gym City, GC 12345</p>
+                        <a href="https://maps.google.com" target="_blank" rel="noopener" class="contact-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Call Us</h3>
+                        <p>Main: <a href="tel:+15551234567">(555) 123-4567</a><br>Support: <a href="tel:+15551234568">(555) 123-4568</a></p>
+                        <span class="contact-note">Available during business hours</span>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email Us</h3>
+                        <p>General: <a href="mailto:info@powerhousegym.com">info@powerhousegym.com</a><br>Support: <a href="mailto:support@powerhousegym.com">support@powerhousegym.com</a></p>
+                        <span class="contact-note">We respond within 24 hours</span>
+                    </div>
+                    <div class="contact-card animate-on-scroll">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <h3>Hours</h3>
+                        <p>Mon-Fri: 5:00 AM - 11:00 PM<br>Sat-Sun: 6:00 AM - 10:00 PM</p>
+                        <span class="contact-note">VIP members: 24/7 access</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form & Map -->
+        <section class="section contact-main">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper animate-on-scroll">
+                        <h2>Send Us a <span class="accent">Message</span></h2>
+                        <p>Have a question? Fill out the form below and we'll get back to you shortly.</p>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName">Full Name *</label>
+                                    <input type="text" id="contactName" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail">Email *</label>
+                                    <input type="email" id="contactEmail" name="email" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactPhone">Phone</label>
+                                    <input type="tel" id="contactPhone" name="phone">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactSubject">Subject *</label>
+                                    <select id="contactSubject" name="subject" required>
+                                        <option value="">Select a subject</option>
+                                        <option value="membership">Membership Inquiry</option>
+                                        <option value="classes">Classes & Programs</option>
+                                        <option value="training">Personal Training</option>
+                                        <option value="corporate">Corporate Rates</option>
+                                        <option value="feedback">Feedback</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">Message *</label>
+                                <textarea id="contactMessage" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                            </div>
+                            <div class="form-note">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Demo Mode: Form submissions are simulated</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg">Send Message <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="contact-map-wrapper animate-on-scroll">
+                        <h2>Find <span class="accent">Us</span></h2>
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878428698!3d40.74076794379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sGoogle!5e0!3m2!1sen!2sus!4v1234567890"
+                                width="100%" 
+                                height="400" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="POWERHOUSE GYM Location">
+                            </iframe>
+                        </div>
+                        <div class="map-info">
+                            <h4>Parking Information</h4>
+                            <p><i class="fas fa-parking"></i> Free parking available in our lot (100+ spaces)</p>
+                            <p><i class="fas fa-subway"></i> 5 min walk from Central Station</p>
+                            <p><i class="fas fa-bus"></i> Bus routes 12, 15, 23 stop nearby</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Free Trial Section -->
+        <section class="section trial-section" id="trial">
+            <div class="container">
+                <div class="trial-wrapper">
+                    <div class="trial-content animate-on-scroll">
+                        <span class="section-tag">Start Today</span>
+                        <h2>Book Your <span class="accent">Free Trial</span></h2>
+                        <p>Experience POWERHOUSE GYM with a complimentary 7-day trial. No credit card required, no commitment.</p>
+                        <ul class="trial-benefits">
+                            <li><i class="fas fa-check-circle"></i> Full gym access for 7 days</li>
+                            <li><i class="fas fa-check-circle"></i> One free group class</li>
+                            <li><i class="fas fa-check-circle"></i> Complimentary fitness assessment</li>
+                            <li><i class="fas fa-check-circle"></i> Tour with a fitness consultant</li>
+                        </ul>
+                    </div>
+                    <div class="trial-form-wrapper animate-on-scroll">
+                        <form class="trial-form" id="trialForm">
+                            <h3>Claim Your Free Trial</h3>
+                            <div class="form-group">
+                                <label for="trialName">Full Name *</label>
+                                <input type="text" id="trialName" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="trialEmail">Email *</label>
+                                <input type="email" id="trialEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="trialPhone">Phone *</label>
+                                <input type="tel" id="trialPhone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="trialDate">Preferred Visit Date</label>
+                                <input type="date" id="trialDate" name="date">
+                            </div>
+                            <div class="form-group">
+                                <label for="trialGoals">Fitness Goals</label>
+                                <select id="trialGoals" name="goals">
+                                    <option value="">Select your primary goal</option>
+                                    <option value="weight-loss">Weight Loss</option>
+                                    <option value="muscle-gain">Build Muscle</option>
+                                    <option value="fitness">General Fitness</option>
+                                    <option value="strength">Increase Strength</option>
+                                    <option value="flexibility">Improve Flexibility</option>
+                                    <option value="stress">Stress Relief</option>
+                                </select>
+                            </div>
+                            <div class="form-note">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Demo Mode: Form submissions are simulated</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block btn-lg">Start Free Trial</button>
+                            <p class="form-disclaimer">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BMI Calculator -->
+        <section class="section bmi-section">
+            <div class="container">
+                <div class="bmi-wrapper">
+                    <div class="bmi-content animate-on-scroll">
+                        <span class="section-tag">Free Tool</span>
+                        <h2>BMI <span class="accent">Calculator</span></h2>
+                        <p>Calculate your Body Mass Index to understand where you stand and set realistic fitness goals.</p>
+                        <div class="bmi-info">
+                            <h4>BMI Categories:</h4>
+                            <ul>
+                                <li><span class="bmi-range underweight">Under 18.5</span> Underweight</li>
+                                <li><span class="bmi-range normal">18.5 - 24.9</span> Normal weight</li>
+                                <li><span class="bmi-range overweight">25 - 29.9</span> Overweight</li>
+                                <li><span class="bmi-range obese">30+</span> Obese</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bmi-calculator animate-on-scroll">
+                        <form id="bmiForm">
+                            <div class="unit-toggle">
+                                <button type="button" class="unit-btn active" data-unit="imperial">Imperial</button>
+                                <button type="button" class="unit-btn" data-unit="metric">Metric</button>
+                            </div>
+                            <div class="form-row imperial-inputs">
+                                <div class="form-group">
+                                    <label for="heightFeet">Height (ft)</label>
+                                    <input type="number" id="heightFeet" min="1" max="8" placeholder="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="heightInches">Height (in)</label>
+                                    <input type="number" id="heightInches" min="0" max="11" placeholder="10">
+                                </div>
+                            </div>
+                            <div class="form-row metric-inputs" style="display:none;">
+                                <div class="form-group">
+                                    <label for="heightCm">Height (cm)</label>
+                                    <input type="number" id="heightCm" min="50" max="250" placeholder="178">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group imperial-inputs">
+                                    <label for="weightLbs">Weight (lbs)</label>
+                                    <input type="number" id="weightLbs" min="50" max="500" placeholder="170">
+                                </div>
+                                <div class="form-group metric-inputs" style="display:none;">
+                                    <label for="weightKg">Weight (kg)</label>
+                                    <input type="number" id="weightKg" min="20" max="250" placeholder="77">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Calculate BMI</button>
+                        </form>
+                        <div class="bmi-result" id="bmiResult" style="display:none;">
+                            <div class="bmi-value">
+                                <span class="bmi-number" id="bmiNumber">0</span>
+                                <span class="bmi-label">Your BMI</span>
+                            </div>
+                            <div class="bmi-category" id="bmiCategory"></div>
+                            <p class="bmi-message" id="bmiMessage"></p>
+                            <a href="#trial" class="btn btn-secondary">Start Your Fitness Journey</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                        <span class="logo-text">POWER<span class="accent">HOUSE</span></span>
+                    </a>
+                    <p>Transform your body and mind with the best fitness community in the city.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="classes.html#strength">Strength Training</a></li>
+                        <li><a href="classes.html#cardio">Cardio</a></li>
+                        <li><a href="classes.html#yoga">Yoga</a></li>
+                        <li><a href="classes.html#hiit">HIIT</a></li>
+                        <li><a href="classes.html#boxing">Boxing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, Gym City, GC 12345</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+15551234567">(555) 123-4567</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@powerhousegym.com">info@powerhousegym.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 POWERHOUSE GYM. All rights reserved | By Bilal.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>

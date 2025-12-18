@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="POWERHOUSE GYM - Transform your body and mind. Join the best fitness community with world-class trainers and equipment.">
+    <title>POWERHOUSE GYM | Transform Your Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <span class="loader-text">POWERHOUSE</span>
+        </div>
+    </div>
+
+    <!-- Special Offer Modal -->
+    <div class="modal" id="offerModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content offer-modal">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="offer-badge">LIMITED TIME</div>
+            <h2>🔥 EXCLUSIVE OFFER 🔥</h2>
+            <p class="offer-text">Join today and get</p>
+            <div class="offer-discount">50% OFF</div>
+            <p class="offer-subtext">Your first 3 months!</p>
+            <form class="offer-form" id="offerForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">CLAIM OFFER</button>
+            </form>
+            <p class="offer-note">*Offer ends in <span id="offerCountdown">23:59:59</span></p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                <span class="logo-text">POWER<span class="accent">HOUSE</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="classes.html" class="nav-link">Classes</a></li>
+                    <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+                    <li><a href="schedule.html" class="nav-link">Schedule</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="contact.html#trial" class="btn btn-primary btn-sm">Start Free Trial</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link active">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="classes.html" class="mobile-nav-link">Classes</a></li>
+            <li><a href="trainers.html" class="mobile-nav-link">Trainers</a></li>
+            <li><a href="schedule.html" class="mobile-nav-link">Schedule</a></li>
+            <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html#trial" class="btn btn-primary btn-block">Start Free Trial</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80" alt="Modern gym interior with equipment">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-text animate-fade-up">
+                    <span class="hero-badge">🏆 #1 Rated Gym in the City</span>
+                    <h1>TRANSFORM YOUR <span class="accent">BODY</span> & <span class="accent">MIND</span></h1>
+                    <p class="hero-subtitle">Join 10,000+ members who've already changed their lives. World-class equipment, expert trainers, and a community that supports your journey.</p>
+                    <div class="hero-cta">
+                        <a href="contact.html#trial" class="btn btn-primary btn-lg">Start Free Trial <i class="fas fa-arrow-right"></i></a>
+                        <a href="about.html#tour" class="btn btn-outline btn-lg"><i class="fas fa-play-circle"></i> Virtual Tour</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="hero-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>No Contract Required</span>
+                        </div>
+                        <div class="hero-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cancel Anytime</span>
+                        </div>
+                        <div class="hero-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Money-Back Guarantee</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <a href="#stats" class="scroll-indicator" aria-label="Scroll down">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats" id="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item animate-on-scroll">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-number" data-target="10000">0</div>
+                        <div class="stat-label">Active Members</div>
+                    </div>
+                    <div class="stat-item animate-on-scroll">
+                        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item animate-on-scroll">
+                        <div class="stat-icon"><i class="fas fa-star"></i></div>
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">5-Star Reviews</div>
+                    </div>
+                    <div class="stat-item animate-on-scroll">
+                        <div class="stat-icon"><i class="fas fa-dumbbell"></i></div>
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Expert Trainers</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Classes -->
+        <section class="section classes-preview">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Our Programs</span>
+                    <h2 class="section-title">Featured <span class="accent">Classes</span></h2>
+                    <p class="section-subtitle">From high-intensity workouts to mindful yoga, we have something for everyone</p>
+                </div>
+                <div class="classes-grid">
+                    <div class="class-card animate-on-scroll">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Strength Training class">
+                            <div class="class-overlay">
+                                <span class="class-level">All Levels</span>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <h3>Strength Training</h3>
+                            <p>Build muscle, increase strength, and boost metabolism with our comprehensive weight training programs.</p>
+                            <div class="class-meta">
+                                <span><i class="fas fa-clock"></i> 60 min</span>
+                                <span><i class="fas fa-fire"></i> 500 cal</span>
+                            </div>
+                            <a href="classes.html#strength" class="btn btn-secondary btn-sm">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="class-card animate-on-scroll">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80" alt="HIIT class">
+                            <div class="class-overlay">
+                                <span class="class-level">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <h3>HIIT Workout</h3>
+                            <p>High-intensity interval training to maximize calorie burn and improve cardiovascular fitness fast.</p>
+                            <div class="class-meta">
+                                <span><i class="fas fa-clock"></i> 45 min</span>
+                                <span><i class="fas fa-fire"></i> 700 cal</span>
+                            </div>
+                            <a href="classes.html#hiit" class="btn btn-secondary btn-sm">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="class-card animate-on-scroll">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="Yoga class">
+                            <div class="class-overlay">
+                                <span class="class-level">Beginner Friendly</span>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <h3>Yoga & Mindfulness</h3>
+                            <p>Find balance, flexibility, and inner peace with our expert-led yoga and meditation sessions.</p>
+                            <div class="class-meta">
+                                <span><i class="fas fa-clock"></i> 75 min</span>
+                                <span><i class="fas fa-fire"></i> 250 cal</span>
+                            </div>
+                            <a href="classes.html#yoga" class="btn btn-secondary btn-sm">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-cta animate-on-scroll">
+                    <a href="classes.html" class="btn btn-primary">View All Classes <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transformation Stories -->
+        <section class="section transformations">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Success Stories</span>
+                    <h2 class="section-title">Real <span class="accent">Transformations</span></h2>
+                    <p class="section-subtitle">Our members' journeys inspire us every day. See what's possible with dedication.</p>
+                </div>
+                <div class="transformation-slider" id="transformationSlider">
+                    <div class="transformation-track">
+                        <div class="transformation-card">
+                            <div class="transformation-images">
+                                <div class="before-after">
+                                    <div class="before">
+                                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80" alt="Before transformation">
+                                        <span class="label">Before</span>
+                                    </div>
+                                    <div class="after">
+                                        <img src="https://images.unsplash.com/photo-1583454155184-870a1f63aebc?w=400&q=80" alt="After transformation">
+                                        <span class="label">After</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="transformation-content">
+                                <div class="transformation-stats">
+                                    <span class="stat">-45 lbs</span>
+                                    <span class="stat">6 months</span>
+                                </div>
+                                <blockquote>"POWERHOUSE changed my life. The trainers pushed me when I needed it and supported me every step of the way."</blockquote>
+                                <div class="transformation-author">
+                                    <strong>Michael R.</strong>
+                                    <span>Member since 2023</span>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transformation-card">
+                            <div class="transformation-images">
+                                <div class="before-after">
+                                    <div class="before">
+                                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80" alt="Before transformation">
+                                        <span class="label">Before</span>
+                                    </div>
+                                    <div class="after">
+                                        <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=400&q=80" alt="After transformation">
+                                        <span class="label">After</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="transformation-content">
+                                <div class="transformation-stats">
+                                    <span class="stat">-30 lbs</span>
+                                    <span class="stat">4 months</span>
+                                </div>
+                                <blockquote>"I never thought I could feel this strong and confident. The community here is incredible!"</blockquote>
+                                <div class="transformation-author">
+                                    <strong>Sarah K.</strong>
+                                    <span>Member since 2022</span>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                        <div class="slider-dots"></div>
+                        <button class="slider-btn next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Preview -->
+        <section class="section membership-preview">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Membership Plans</span>
+                    <h2 class="section-title">Choose Your <span class="accent">Plan</span></h2>
+                    <p class="section-subtitle">Flexible options to fit your lifestyle and goals. No hidden fees, ever.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card animate-on-scroll">
+                        <div class="pricing-header">
+                            <h3>Basic</h3>
+                            <div class="price">
+                                <span class="currency">ETB</span>
+                                <span class="amount">29</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Full gym access</li>
+                            <li><i class="fas fa-check"></i> Locker room access</li>
+                            <li><i class="fas fa-check"></i> Free WiFi</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Group classes</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Personal training</li>
+                        </ul>
+                        <a href="pricing.html" class="btn btn-outline btn-block">Get Started</a>
+                    </div>
+                    <div class="pricing-card featured animate-on-scroll">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Premium</h3>
+                            <div class="price">
+                                <span class="currency">ETB</span>
+                                <span class="amount">59</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Full gym access</li>
+                            <li><i class="fas fa-check"></i> All group classes</li>
+                            <li><i class="fas fa-check"></i> Sauna & spa access</li>
+                            <li><i class="fas fa-check"></i> 2 PT sessions/month</li>
+                            <li><i class="fas fa-check"></i> Nutrition guidance</li>
+                        </ul>
+                        <a href="pricing.html" class="btn btn-primary btn-block">Get Started</a>
+                    </div>
+                    <div class="pricing-card animate-on-scroll">
+                        <div class="pricing-header">
+                            <h3>VIP</h3>
+                            <div class="price">
+                                <span class="currency">ETB</span>
+                                <span class="amount">99</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Everything in Premium</li>
+                            <li><i class="fas fa-check"></i> Unlimited PT sessions</li>
+                            <li><i class="fas fa-check"></i> Priority booking</li>
+                            <li><i class="fas fa-check"></i> Guest passes (4/month)</li>
+                            <li><i class="fas fa-check"></i> Exclusive events</li>
+                        </ul>
+                        <a href="pricing.html" class="btn btn-outline btn-block">Get Started</a>
+                    </div>
+                </div>
+                <div class="pricing-note animate-on-scroll">
+                    <p><i class="fas fa-shield-alt"></i> 30-day money-back guarantee on all plans. No questions asked.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facility Highlights -->
+        <section class="section facilities">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Our Facilities</span>
+                    <h2 class="section-title">World-Class <span class="accent">Equipment</span></h2>
+                    <p class="section-subtitle">50,000 sq ft of premium fitness space designed for your success</p>
+                </div>
+                <div class="facilities-grid">
+                    <div class="facility-card animate-on-scroll">
+                        <div class="facility-icon"><i class="fas fa-dumbbell"></i></div>
+                        <h3>Free Weights Zone</h3>
+                        <p>Complete range of dumbbells, barbells, and Olympic lifting platforms</p>
+                    </div>
+                    <div class="facility-card animate-on-scroll">
+                        <div class="facility-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3>Cardio Deck</h3>
+                        <p>100+ machines including treadmills, bikes, and rowing machines</p>
+                    </div>
+                    <div class="facility-card animate-on-scroll">
+                        <div class="facility-icon"><i class="fas fa-spa"></i></div>
+                        <h3>Recovery Suite</h3>
+                        <p>Sauna, steam room, and massage therapy services</p>
+                    </div>
+                    <div class="facility-card animate-on-scroll">
+                        <div class="facility-icon"><i class="fas fa-users"></i></div>
+                        <h3>Group Studios</h3>
+                        <p>3 dedicated studios for yoga, cycling, and group fitness</p>
+                    </div>
+                    <div class="facility-card animate-on-scroll">
+                        <div class="facility-icon"><i class="fas fa-boxing-glove"></i></div>
+                        <h3>Boxing Ring</h3>
+                        <p>Full-size ring with heavy bags and speed bags</p>
+                    </div>
+                    <div class="facility-card animate-on-scroll">
+                        <div class="facility-icon"><i class="fas fa-swimmer"></i></div>
+                        <h3>Pool & Aqua</h3>
+                        <p>25m lap pool and aqua fitness classes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Gallery -->
+        <section class="section instagram-section">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">@powerhousegym</span>
+                    <h2 class="section-title">Join Our <span class="accent">Community</span></h2>
+                </div>
+                <div class="instagram-grid">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram-item">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Gym interior">
+                        <div class="instagram-overlay"><i class="fab fa-instagram"></i></div>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram-item">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="Group fitness class">
+                        <div class="instagram-overlay"><i class="fab fa-instagram"></i></div>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram-item">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c149a?w=400&q=80" alt="Weight training">
+                        <div class="instagram-overlay"><i class="fab fa-instagram"></i></div>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram-item">
+                        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=400&q=80" alt="Cardio equipment">
+                        <div class="instagram-overlay"><i class="fab fa-instagram"></i></div>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram-item">
+                        <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=400&q=80" alt="Personal training">
+                        <div class="instagram-overlay"><i class="fab fa-instagram"></i></div>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram-item">
+                        <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=400&q=80" alt="Yoga class">
+                        <div class="instagram-overlay"><i class="fab fa-instagram"></i></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section">
+            <div class="cta-bg">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1920&q=80" alt="Fitness motivation">
+            </div>
+            <div class="cta-overlay"></div>
+            <div class="container">
+                <div class="cta-content animate-on-scroll">
+                    <h2>Ready to Start Your <span class="accent">Transformation</span>?</h2>
+                    <p>Join today and get your first week FREE. No commitment, no pressure.</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html#trial" class="btn btn-primary btn-lg">Start Free Trial</a>
+                        <a href="tel:+15551234567" class="btn btn-outline btn-lg"><i class="fas fa-phone"></i> (555) 123-4567</a>
+                    </div>
+                    <div class="trust-badges">
+                        <div class="trust-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Money-Back Guarantee</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Cancel Anytime</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i class="fas fa-award"></i>
+                            <span>Award Winning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                        <span class="logo-text">POWER<span class="accent">HOUSE</span></span>
+                    </a>
+                    <p>Transform your body and mind with the best fitness community in the city. Join 10,000+ members today.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="classes.html#strength">Strength Training</a></li>
+                        <li><a href="classes.html#cardio">Cardio</a></li>
+                        <li><a href="classes.html#yoga">Yoga</a></li>
+                        <li><a href="classes.html#hiit">HIIT</a></li>
+                        <li><a href="classes.html#boxing">Boxing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, Gym City, GC 12345</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+15551234567">(555) 123-4567</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@powerhousegym.com">info@powerhousegym.com</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 5AM-11PM | Sat-Sun: 6AM-10PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 POWERHOUSE GYM. All rights reserved | by Bilal.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot" id="chatbot">
+        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">
+            <i class="fas fa-comments"></i>
+            <span class="chatbot-badge">1</span>
+        </button>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chatbot-info">
+                    <h4>POWERHOUSE Assistant</h4>
+                    <span class="chatbot-status">Online</span>
+                </div>
+                <button class="chatbot-close" aria-label="Close chat"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chat-message bot">
+                    <p>Hey there! 👋 Welcome to POWERHOUSE GYM! How can I help you today?</p>
+                </div>
+            </div>
+            <div class="chatbot-options" id="chatbotOptions">
+                <button class="chat-option" data-response="pricing">💰 Membership Pricing</button>
+                <button class="chat-option" data-response="classes">🏋️ Class Schedule</button>
+                <button class="chat-option" data-response="trial">🎁 Free Trial</button>
+                <button class="chat-option" data-response="hours">🕐 Opening Hours</button>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Type a message..." id="chatInput">
+                <button id="chatSend" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
